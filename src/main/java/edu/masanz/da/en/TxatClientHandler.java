@@ -123,6 +123,20 @@ public class TxatClientHandler extends Thread {
 
     private void sendCommandsList() {
         // TODO sendCommandsList
+        StringBuilder sb = new StringBuilder("");
+        sb.append("\nTODOS LOS COMANDOS:\n");
+        sb.append("/KILL * = matar a * jugador\n");
+        sb.append("/MOVE * = mover a * lugar\n");
+        sb.append("/MAPA = mostrar el mapa\n");
+        sb.append("/PWD = lugar actual y jugadores que están en la misma sala\n");
+        sb.append("/ALERT = convocar una alerta\n");
+        sb.append("/VOTE * = votar a alguien\n");
+        sb.append("/ALIVE = personas que están vivas\n");
+        sb.append("/FIX * = arreglar una tarea\n");
+        sb.append("/DESTROY * = romper una tarea\n");
+        sb.append("/READY = estas preparado en fase de espera\n");
+        sb.append("/HELP = lista de comandos\n");
+        out.println(sb);
     }
 
     private void arreglaTarea(String nombreTarea) {
